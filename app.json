@@ -5,6 +5,11 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
     "scheme": "marquee",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -12,6 +17,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.jahreduy.marquee",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +50,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b0969a07-c239-4127-8f2f-452cf9de288b"
+      }
     }
   }
 }
